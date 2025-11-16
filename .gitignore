@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+.venv/
+env/
+venv/
+
+data/raw/
+data/processed/
+models/
+reports/
+
+
